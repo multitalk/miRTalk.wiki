@@ -16,11 +16,11 @@ sc_celltype
 [2] create miRTalk object using single-cell transcriptomics data
 ```
 > obj <- create_miRTalk(sc_data = sc_data,
-                          sc_celltype = sc_celltype,
-                          species = "Human",
-                          condition = rep("condition",length(sc_celltype)),
-                          evbiog = evbiog,
-                          risc = risc)
+                        sc_celltype = sc_celltype,
+                        species = "Human",
+                        condition = rep("condition",length(sc_celltype)),
+                        evbiog = evbiog,
+                        risc = risc)
 Warning: The following features are not present in the object: AGO2, not searching for symbol synonyms
 ```
 [3] Find highly variable target genes with DEGs and HVGs with `find_hvtg`
