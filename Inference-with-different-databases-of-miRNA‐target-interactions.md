@@ -1,4 +1,4 @@
-The miRTalkDB contains the miRNA-target interactions obtained from the two databases, miRTarBase and TarBase. Given the large size for the TarBase, the default selection in miRTalk is the miRTarBase with the parameter `database = "miRTarBase"` in the function `find_miRNA`. We also allow users to use their own database with the parameter `mir2tar` in the function `find_miRNA`. Step-by-step procedures are shown below:
+The miRTalkDB contains the miRNA-target interactions obtained from the two databases, miRTarBase and TarBase. Given the large size for the TarBase, the default selection in miRTalk is the miRTarBase with the parameter `database = "miRTarBase"` in the function `find_miRNA`. We allow users to select the different database with the parameter `database` in the function `find_miRNA`. Step-by-step procedures are shown below:
 
 [1] load the example data
 ```
@@ -16,11 +16,11 @@ sc_celltype
 [2] create miRTalk object using single-cell transcriptomics data
 ```
 > obj <- create_miRTalk(sc_data = sc_data,
-                          sc_celltype = sc_celltype,
-                          species = "Human",
-                          condition = rep("condition",length(sc_celltype)),
-                          evbiog = evbiog,
-                          risc = risc)
+                        sc_celltype = sc_celltype,
+                        species = "Human",
+                        condition = rep("condition",length(sc_celltype)),
+                        evbiog = evbiog,
+                        risc = risc)
 Warning: The following features are not present in the object: AGO2, not searching for symbol synonyms
 ```
 [3] Find highly variable target genes with DEGs and HVGs with `find_hvtg`
