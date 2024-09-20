@@ -1,7 +1,7 @@
 Welcome to the miRTalk wiki!
 
 ### [Inference of miRNA-target interactions with negative regulation](https://github.com/multitalk/miRTalk/wiki/Inference-of-miRNA%E2%80%90target-interactions-with-negative-regulation)
-### Inference of miRNA-target interactions with positive regulation
+### [Inference of miRNA-target interactions with positive regulation](https://github.com/multitalk/miRTalk/wiki/Inference-of-miRNA%E2%80%90target-interactions-with-positive-regulation)
 ### Inference with different databases of miRNA-target interactions
 ### Analysis of specifity for a given receiver cell type
 ### Analysis of functional annotations for a miRNA and its target gene
