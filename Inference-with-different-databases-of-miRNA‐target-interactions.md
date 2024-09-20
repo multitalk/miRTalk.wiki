@@ -68,8 +68,4 @@ Warning: The following features are not present in the object: AGO2, not searchi
 > obj <- find_miRTalk(obj, if_doParallel = F)
 [condition] 
 [++++++++++++++++++++++++++++++] Finished:100% time:00:04:57
-
-> obj
-An object of class miRTalk 
-0 EV-derived miRNA-target interactions
 ```
