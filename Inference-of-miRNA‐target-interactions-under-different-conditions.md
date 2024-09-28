@@ -34,7 +34,7 @@ Warning: The following features are not present in the object: AGO2, not searchi
                     mir2tar = mir2tar)
 ```
 
-[5] Infer cell-cell communication mediated by EV-derived miRNAs from senders to receivers
+[5] __Infer cell-cell communication mediated by EV-derived miRNAs from senders to receivers under different conditions__
 ```
 > obj <- find_miRTalk(obj, if_doParallel = F)
 [condition] 
