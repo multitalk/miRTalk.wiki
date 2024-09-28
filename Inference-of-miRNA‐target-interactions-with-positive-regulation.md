@@ -2,7 +2,7 @@ Considering the target gene can be positively reguated by the miRNA, we allow us
 
 [1] load the example data
 ```
-> load("example.rda")
+> load(paste0(system.file(package = 'miRTalk'), "/extdata/example.rda"))
 
 > dim(sc_data)
 [1] 22898   515
