@@ -49,4 +49,18 @@ Warning: The following features are not present in the object: AGO2, not searchi
 > nrow(obj_cci[obj_cci$condition == "Disease",])
 [1] 194
 ```
-__Note: when there are multiple conditions in the `obj`, please set the parameter `condition` for the subsequent analysis and visulization__
+__Note: when there are multiple conditions in the `obj`, please set the parameter `condition` for the subsequent analysis and visulization since the default is to combine all miRNA-target interactions under different conditions for visulization__
+
+```
+> plot_miRTalk_chord(object, condition = NULL, ...)
+> plot_miRTalk_circle(object, condition = NULL, ...)
+> plot_miRTalk_circle_simple(object, condition = NULL, ...)
+> plot_miRTalk_sankey(object, condition = NULL, ...)
+> plot_miRTalk_heatmap(object, condition = NULL, ...)
+> plot_miR_heatmap(object, condition = NULL, ...)
+> plot_target_heatmap(object, condition = NULL, ...)
+> plot_miR_bubble(object, condition = NULL, ...)
+> plot_miR2tar_chord(object, condition = NULL, ...)
+> plot_miR2tar_circle(object, condition = NULL, ...)
+> plot_miR2tar_heatmap(object, condition = NULL, ...)
+```
