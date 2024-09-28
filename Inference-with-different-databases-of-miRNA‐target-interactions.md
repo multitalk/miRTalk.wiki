@@ -2,7 +2,7 @@ The miRTalkDB contains the miRNA-target interactions obtained from the two datab
 
 [1] load the example data
 ```
-> load("example.rda")
+> load(paste0(system.file(package = 'miRTalk'), "/extdata/example.rda"))
 
 > dim(sc_data)
 [1] 22898   515
