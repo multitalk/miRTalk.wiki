@@ -5,4 +5,4 @@ Welcome to the miRTalk wiki!
 ### [Inference with different databases of miRNA-target interactions](https://github.com/multitalk/miRTalk/wiki/Inference-with-different-databases-of-miRNA%E2%80%90target-interactions)
 ### [Analysis of specifity for a given receiver cell type](https://github.com/multitalk/miRTalk/wiki/Analysis-of-specifity-for-a-given-receiver-cell-type)
 ### [Analysis of functional annotations for a miRNA and its target gene](https://github.com/multitalk/miRTalk/wiki/Analysis-of-functional-annotations-for-a-miRNA-and-its-target-gene)
-### Analysis of potential of circulating miRNAs and organ-organ communication
+### [Analysis of potential of circulating miRNAs and organ-organ communication](https://github.com/multitalk/miRTalk/wiki/Analysis-of-potential-of-circulating-miRNAs-and-organ%E2%80%90organ-communication)
