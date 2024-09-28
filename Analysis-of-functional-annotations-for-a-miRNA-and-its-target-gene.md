@@ -52,7 +52,14 @@ An object of class miRTalk
                                      mir2path = mir2path,
                                      miRNA = "hsa-miR-133a-3p",
                                      targetgenes = "ANXA2")
-> res_pathway[[3]]$miRNA_term
+
+> str(res_pathway[[1]]$miRNA_term) # pathways for hsa-miR-133a-3p
+chr [1:382] "CELLULAR RESPONSE TO GLUCOCORTICOID STIMULUS" "ANGIOGENESIS" ...
+
+> str(res_pathway[[2]]$miRNA_term) # pathways for hsa-miR-133a-3p
+chr [1:173] "THE PROCESS IN WHICH INACTIVE PLASMINOGEN IS PROCESSED TO ACTIVE PLASMIN. THIS PROCESS INCLUDES CLEAVAGE AT AN "| __truncated__ ...
+
+> res_pathway[[3]]$miRNA_term # overlapped/shared pathways
  [1] "ANGIOGENESIS"                                                                          
  [2] "INNATE IMMUNE SYSTEM"                                                                  
  [3] "GENE AND PROTEIN EXPRESSION BY JAK-STAT SIGNALING AFTER INTERLEUKIN-12 STIMULATION"    
@@ -69,7 +76,7 @@ An object of class miRTalk
 [14] "POSITIVE REGULATION OF TRANSCRIPTION BY RNA POLYMERASE II"                             
 [15] "POSITIVE REGULATION OF RECEPTOR-MEDIATED ENDOCYTOSIS INVOLVED IN CHOLESTEROL TRANSPORT"
 
-> res_pathway[[3]]$target_gene_term
+> res_pathway[[3]]$target_gene_term # overlapped/shared pathways
  [1] "ANGIOGENESIS"                                                                          
  [2] "INNATE IMMUNE SYSTEM"                                                                  
  [3] "GENE AND PROTEIN EXPRESSION BY JAK-STAT SIGNALING AFTER INTERLEUKIN-12 STIMULATION"    
