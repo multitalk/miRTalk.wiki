@@ -27,12 +27,11 @@ Warning: The following features are not present in the object: AGO2, not searchi
 ```
 > obj <- find_hvtg(object = obj)
 ```
-[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`. __Set the parameter `regulation` as `negative` for the inference of negatively regulated miRNA-target interactions__
+[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`.
 ```
 > obj <- find_miRNA(object = obj,
                     mir_info = mir_info,
-                    mir2tar = mir2tar,
-                    regulation = "negative")
+                    mir2tar = mir2tar)
 ```
 
 [5] Infer cell-cell communication mediated by EV-derived miRNAs from senders to receivers
@@ -46,7 +45,7 @@ An object of class miRTalk
 460 EV-derived miRNA-target interactions
 ```
 
-[6] Analysis of specifity for a given receiver cell type, here, B cell
+[6] __Analysis of specifity for a given receiver cell type, here, B cell__
 ```
 > plot_target_heatmap(object = obj, celltype = "Bcell")
 ```
