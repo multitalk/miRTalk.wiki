@@ -69,7 +69,7 @@ An object of class miRTalk
 [14] "POSITIVE REGULATION OF TRANSCRIPTION BY RNA POLYMERASE II"                             
 [15] "POSITIVE REGULATION OF RECEPTOR-MEDIATED ENDOCYTOSIS INVOLVED IN CHOLESTEROL TRANSPORT"
 
-> res_pathway[[3]]$miRNA_term
+> res_pathway[[3]]$target_gene_term
  [1] "ANGIOGENESIS"                                                                          
  [2] "INNATE IMMUNE SYSTEM"                                                                  
  [3] "GENE AND PROTEIN EXPRESSION BY JAK-STAT SIGNALING AFTER INTERLEUKIN-12 STIMULATION"    
