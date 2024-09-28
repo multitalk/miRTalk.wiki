@@ -1,1 +1,1 @@
-Analysis of specifity for a given receiver cell type
+To weigh the regulatory contribution of cell-type-specific miRNAs in senders on the same target gene in receivers and identify the key inhibitor of the target gene in case all the co-inhibitor miRNAs are lowly expressed in the receiver cells, we have incorporated the analysis of specifity for a given receiver cell type based on the inferred MiTIs and miRNA scores.
