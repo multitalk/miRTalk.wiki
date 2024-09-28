@@ -1,4 +1,4 @@
-As the target gene is usually negatively reguated by the miRNA, the default selection in miRTalk is to infer the cell-cell communication mediated by the negatively regulated miRNA-target interactions with the parameter `regulation = "negative"` in the function `find_miRNA`, namely high expression of the miRNA gene in the sender cell type and low expression of the target gene in the receiver cell type. Step-by-step procedures are shown below:
+For scRNA-seq datasets with different conditions, we allow users to infer the cell-cell communication mediated by the miRNA-target interactions with the parameter `condition` in the function `create_miRTalk`. __Also, users can perform the inference for each condition, seperately. Given the different highly varible genes with `find_hvtg` between the inference of different conditions together and seperately, the results might be slightly different__. Step-by-step procedures are shown below:
 
 [1] load the example data
 ```
@@ -18,7 +18,7 @@ sc_celltype
 > obj <- create_miRTalk(sc_data = sc_data,
                         sc_celltype = sc_celltype,
                         species = "Human",
-                        condition = rep("condition",length(sc_celltype)),
+                        condition = c(rep("Control", 250), rep("Disease", 265)),
                         evbiog = evbiog,
                         risc = risc)
 Warning: The following features are not present in the object: AGO2, not searching for symbol synonyms
@@ -27,12 +27,11 @@ Warning: The following features are not present in the object: AGO2, not searchi
 ```
 > obj <- find_hvtg(object = obj)
 ```
-[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`. __Set the parameter `regulation` as `negative` for the inference of negatively regulated miRNA-target interactions__
+[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`.
 ```
 > obj <- find_miRNA(object = obj,
                     mir_info = mir_info,
-                    mir2tar = mir2tar,
-                    regulation = "negative")
+                    mir2tar = mir2tar)
 ```
 
 [5] Infer cell-cell communication mediated by EV-derived miRNAs from senders to receivers
@@ -41,7 +40,6 @@ Warning: The following features are not present in the object: AGO2, not searchi
 [condition] 
 [++++++++++++++++++++++++++++++] Finished:100% time:00:04:57
 
-> obj
-An object of class miRTalk 
-460 EV-derived miRNA-target interactions
+> str(obj@cci)
+
 ```
