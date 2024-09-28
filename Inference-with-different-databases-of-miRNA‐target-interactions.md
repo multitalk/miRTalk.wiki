@@ -27,7 +27,7 @@ Warning: The following features are not present in the object: AGO2, not searchi
 ```
 > obj <- find_hvtg(object = obj)
 ```
-[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`.
+[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`. __Set the parameter `database`__
 ```
 > table(mir2tar[mir2tar$source == "TarBase-v9.0",]$species) # number of miRNA-target interactions in TarBase
   Human   Mouse     Rat 
