@@ -2,7 +2,7 @@ As the target gene is usually negatively reguated by the miRNA, the default sele
 
 [1] load the example data
 ```
-> load("example.rda")
+> load(paste0(system.file(package = 'miRTalk'), "/extdata/example.rda"))
 
 > dim(sc_data)
 [1] 22898   515
