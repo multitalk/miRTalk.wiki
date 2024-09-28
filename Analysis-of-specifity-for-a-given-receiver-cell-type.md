@@ -46,7 +46,7 @@ An object of class miRTalk
 460 EV-derived miRNA-target interactions
 ```
 
-[6] Analysis of specifity for a given receiver cell type
+[6] Analysis of specifity for a given receiver cell type, here, B cell
 ```
 > plot_target_heatmap(object = obj, celltype = "Bcell")
 ```
