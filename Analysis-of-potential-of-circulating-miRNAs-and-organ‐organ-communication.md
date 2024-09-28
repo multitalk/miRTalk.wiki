@@ -48,6 +48,11 @@ An object of class miRTalk
 [6] __Analysis of potential of circulating miRNAs and organ‐organ communication__
 ```
 > res_circulating <- get_miRTalk_circulating_score(obj)
+> str(res_circulating)
+'data.frame':	19 obs. of  3 variables:
+ $ miRNA            : chr  "hsa-miR-146a-5p" "hsa-miR-146a-5p" "hsa-miR-146a-5p" "hsa-miR-146a-5p" ...
+ $ score            : num  0.661 0.661 0.661 0.661 1 ...
+ $ celltype_receiver: chr  "condition_Tcell" "condition_Tumor" "condition_Bcell" "condition_Myeloid" ...
 
 # plotting
 > res_circulating$celltype_receiver <- paste0(res_circulating$condition,"_",res_circulating$celltype_receiver)
