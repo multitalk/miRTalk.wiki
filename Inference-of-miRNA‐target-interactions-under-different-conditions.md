@@ -37,9 +37,16 @@ Warning: The following features are not present in the object: AGO2, not searchi
 [5] __Infer cell-cell communication mediated by EV-derived miRNAs from senders to receivers under different conditions__
 ```
 > obj <- find_miRTalk(obj, if_doParallel = F)
-[condition] 
-[++++++++++++++++++++++++++++++] Finished:100% time:00:04:57
+[Control] 
+[++++++++++++++++++++++++++++++] Finished:100% time:00:03:02
+[Disease] 
+[++++++++++++++++++++++++++++++] Finished:100% time:00:02:16
 
-> str(obj@cci)
+> obj_cci <- obj@cci
+> nrow(obj_cci[obj_cci$condition == "Control",])
+[1] 301
 
+> nrow(obj_cci[obj_cci$condition == "Disease",])
+[1] 194
 ```
+__Note: when there are multiple conditions in the `obj`, please set the parameter `condition` for the subsequent analysis and visulization__
