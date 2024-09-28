@@ -45,12 +45,44 @@ An object of class miRTalk
 460 EV-derived miRNA-target interactions
 ```
 
-[6] __Analysis of functional annotations for a miRNA and its target gene__
+[6] __Analysis of functional annotations for a miRNA and its target gene, for example, overlapped/shared pathways__
 ```
 > res_pathway <- get_miRTalk_pathway(object = obj,
-                                     gene2path = gene2gene,
+                                     gene2path = gene2path,
                                      mir2path = mir2path,
-                                     miRNA = , 
-                                     targetgenes = )
-> 
+                                     miRNA = "hsa-miR-133a-3p",
+                                     targetgenes = "ANXA2")
+> res_pathway[[3]]$miRNA_term
+ [1] "ANGIOGENESIS"                                                                          
+ [2] "INNATE IMMUNE SYSTEM"                                                                  
+ [3] "GENE AND PROTEIN EXPRESSION BY JAK-STAT SIGNALING AFTER INTERLEUKIN-12 STIMULATION"    
+ [4] "SIGNALING BY INTERLEUKINS"                                                             
+ [5] "INTERLEUKIN-12 SIGNALING"                                                              
+ [6] "MUSCLE CONTRACTION"                                                                    
+ [7] "NEUTROPHIL DEGRANULATION"                                                              
+ [8] "SMOOTH MUSCLE CONTRACTION"                                                             
+ [9] "OSTEOCLAST DEVELOPMENT"                                                                
+[10] "MUSCLE CONTRACTION"                                                                    
+[11] "INTERLEUKIN-12 FAMILY SIGNALING"                                                       
+[12] "NEUTROPHIL DEGRANULATION"                                                              
+[13] "POSITIVE REGULATION OF LOW-DENSITY LIPOPROTEIN PARTICLE CLEARANCE"                     
+[14] "POSITIVE REGULATION OF TRANSCRIPTION BY RNA POLYMERASE II"                             
+[15] "POSITIVE REGULATION OF RECEPTOR-MEDIATED ENDOCYTOSIS INVOLVED IN CHOLESTEROL TRANSPORT"
+
+> res_pathway[[3]]$miRNA_term
+ [1] "ANGIOGENESIS"                                                                          
+ [2] "INNATE IMMUNE SYSTEM"                                                                  
+ [3] "GENE AND PROTEIN EXPRESSION BY JAK-STAT SIGNALING AFTER INTERLEUKIN-12 STIMULATION"    
+ [4] "SIGNALING BY INTERLEUKINS"                                                             
+ [5] "INTERLEUKIN-12 SIGNALING"                                                              
+ [6] "MUSCLE CONTRACTION"                                                                    
+ [7] "NEUTROPHIL DEGRANULATION"                                                              
+ [8] "SMOOTH MUSCLE CONTRACTION"                                                             
+ [9] "OSTEOCLAST DEVELOPMENT"                                                                
+[10] "MUSCLE CONTRACTION"                                                                    
+[11] "INTERLEUKIN-12 FAMILY SIGNALING"                                                       
+[12] "NEUTROPHIL DEGRANULATION"                                                              
+[13] "POSITIVE REGULATION OF LOW-DENSITY LIPOPROTEIN PARTICLE CLEARANCE"                     
+[14] "POSITIVE REGULATION OF TRANSCRIPTION BY RNA POLYMERASE II"                             
+[15] "POSITIVE REGULATION OF RECEPTOR-MEDIATED ENDOCYTOSIS INVOLVED IN CHOLESTEROL TRANSPORT"
 ```
