@@ -1,5 +1,5 @@
 Considering that studies have demonstrated that sequence motifs within miRNAs can predict their secretion in EVs (see 10.1038/s41586-021-04234-3)
-we add a parameter `EXOmotif` in the function `find_miRNA`, namely a sequence called EXOmotif to help miRNA secretion in EVs such as “CAUG”, “CGGGAG”. Step-by-step procedures are shown below:
+we add a parameter `if_use_human_data` in the function `find_miRNA`, namely whether to use homologous human data in mir_info and mir2tar for mouse or rat scRNA-seq data. For human scRNA-seq data, no need to do it. For mouse or rat data, you can set it TRUE. Step-by-step procedures are shown below:
 
 [1] load the example data
 ```
@@ -28,31 +28,23 @@ Warning: The following features are not present in the object: AGO2, not searchi
 ```
 > obj <- find_hvtg(object = obj)
 ```
-[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`. __Set the parameter `EXOmotif` to refine EV-derived miRNAs and miRNA‐target interactions__
+[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`. __Set the parameter `if_use_human_data` as `TRUE` to use human data about miRNA-target interactions. To combine the human data and raw mouse/rat data, set the parameter `if_combine` as `TRUE`. `gene2gene` must be provided when `if_use_human_data = TRUE`__
 ```
 > obj <- find_miRNA(object = obj,
                     mir_info = mir_info,
                     mir2tar = mir2tar,
-                    EXOmotif = "CAUG") # or "CGGGAG"
+                    if_use_human_data = TRUE,
+                    gene2gene = gene2gene)
+# or 
+> obj <- find_miRNA(object = obj,
+                    mir_info = mir_info,
+                    mir2tar = mir2tar,
+                    if_use_human_data = TRUE,
+                    if_combine = TRUE,
+                    gene2gene = gene2gene)
 ```
 
 [5] Infer cell-cell communication mediated by EV-derived miRNAs from senders to receivers
 ```
 > obj <- find_miRTalk(obj, if_doParallel = F)
-[condition] 
-[++++++++++++++++++++++++++++++] Finished:100% time:00:00:33
-
-> obj
-An object of class miRTalk 
-52 EV-derived miRNA-target interactions
-
-> obj_miR_EXOmotif <- obj@miR
-> obj_miR_EXOmotif[,c("miRNA_mature","seq")]
-       miRNA_mature                     seq
-274 hsa-miR-146a-5p  UGAGAACUGAAUUCCAUGGGUU
-408  hsa-miR-202-3p    AGAGGUAUAGGGCAUGGGAA
-535 hsa-miR-302b-5p  ACUUUAACAUGGAAGUGCUUUC
-536 hsa-miR-302b-3p UAAGUGCUUCCAUGUUUUAGUAG
 ```
-
-![image](https://github.com/user-attachments/assets/e6a3854a-1c3e-4587-a60c-5c02ebdf439c)
