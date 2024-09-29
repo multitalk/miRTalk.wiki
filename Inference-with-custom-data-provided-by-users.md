@@ -35,7 +35,7 @@ sc_celltype
 
 > obj@data[["var_genes"]] <- var_genes_custom
 ```
-[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`.Users can use their own `mir_info` and `mir2tar`. See [`/data`](https://github.com/multitalk/miRTalk/tree/main/data) page for detailed information. __Keep the data type and colnames consistent with the system data.frame when using your own `mir_info_custom` and `mir2tar_custom`__
+[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`. Users can use their own `mir_info` and `mir2tar`. See [`/data`](https://github.com/multitalk/miRTalk/tree/main/data) page for detailed information. __Keep the data type and colnames consistent with the system data.frame when using your own `mir_info_custom` and `mir2tar_custom`__
 ```
 > colnames(mir_info)
  [1] "miRNA"             "miRNA_mature"      "gene"             
@@ -59,3 +59,17 @@ sc_celltype
 [++++++++++++++++++++++++++++++] Finished:100% time:00:04:57
 ```
 
+[6] Analysis of functional annotations for a miRNA and its target gene, for example, overlapped/shared pathways. Users can use their own `gene2path` and `mir2path`. See [`/data`](https://github.com/multitalk/miRTalk/tree/main/data) page for detailed information. __Keep the data type and colnames consistent with the system data.frame when using your own `gene2path_custom` and `mir2path_custom`__
+```
+> colnames(gene2path)
+[1] "term"    "gene"    "type"    "species" "source" 
+> colnames(mir2path)
+[1] "term"   "mir"    "type"   "source"
+
+> res_pathway <- get_miRTalk_pathway(object = obj,
+                                     gene2path = gene2path_custom,
+                                     mir2path = mir2path_custom,
+                                     miRNA = "hsa-miR-133a-3p",
+                                     targetgenes = "ANXA2")
+
+```
