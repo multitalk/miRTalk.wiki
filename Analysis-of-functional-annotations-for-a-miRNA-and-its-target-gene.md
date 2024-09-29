@@ -56,7 +56,7 @@ An object of class miRTalk
 > str(res_pathway[[1]]$miRNA_term) # pathways for hsa-miR-133a-3p
 chr [1:382] "CELLULAR RESPONSE TO GLUCOCORTICOID STIMULUS" "ANGIOGENESIS" ...
 
-> str(res_pathway[[2]]$miRNA_term) # pathways for ANXA2
+> str(res_pathway[[2]]$target_gene_term) # pathways for ANXA2
 chr [1:173] "THE PROCESS IN WHICH INACTIVE PLASMINOGEN IS PROCESSED TO ACTIVE PLASMIN. THIS PROCESS INCLUDES CLEAVAGE AT AN "| __truncated__ ...
 
 > res_pathway[[3]]$miRNA_term # overlapped/shared pathways
