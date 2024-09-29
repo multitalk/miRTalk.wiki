@@ -9,5 +9,5 @@ Welcome to the miRTalk wiki!
 ### [Analysis of specifity for a given receiver cell type](https://github.com/multitalk/miRTalk/wiki/Analysis-of-specifity-for-a-given-receiver-cell-type)
 ### [Analysis of functional annotations for a miRNA and its target gene](https://github.com/multitalk/miRTalk/wiki/Analysis-of-functional-annotations-for-a-miRNA-and-its-target-gene)
 ### [Analysis of potential of circulating miRNAs and organ-organ communication](https://github.com/multitalk/miRTalk/wiki/Analysis-of-potential-of-circulating-miRNAs-and-organ%E2%80%90organ-communication)
-### Use EXOMotif to refine miRNA-target interactions
+### Use EXOmotif to refine miRNA-target interactions
 ### Use Human data for the inference of mouse and rat data
