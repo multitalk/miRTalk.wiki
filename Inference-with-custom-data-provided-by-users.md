@@ -35,12 +35,21 @@ sc_celltype
 
 > obj@data[["var_genes"]] <- var_genes_custom
 ```
-[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`. __Set the parameter `regulation` as `negative` for the inference of negatively regulated miRNA-target interactions__
+[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`.Users can use their own `mir_info` and `mir2tar`. See [`/data` page]() for detailed information. __Keep the data type and colnames consistent with the system data.frame when using your own `mir_info_custom` and `mir2tar_custom`__
 ```
+> colnames(mir_info)
+ [1] "miRNA"             "miRNA_mature"      "gene"             
+ [4] "species"           "EV_evidence"       "tissue_TarBase"   
+ [7] "celltype_TarBase"  "seq"               "circulating_miRNA"
+[10] "avg_rpm"
+> colnames(mir2tar)
+[1] "miRNA"        "source"       "miRNA_mature" "target_gene" 
+[5] "species"      "experiments"  "support"      "pmid"        
+[9] "regulation"
+
 > obj <- find_miRNA(object = obj,
-                    mir_info = mir_info,
-                    mir2tar = mir2tar,
-                    regulation = "negative")
+                    mir_info = mir_info_custom,
+                    mir2tar = mir2tar_custom)
 ```
 
 [5] Infer cell-cell communication mediated by EV-derived miRNAs from senders to receivers
@@ -48,8 +57,5 @@ sc_celltype
 > obj <- find_miRTalk(obj, if_doParallel = F)
 [condition] 
 [++++++++++++++++++++++++++++++] Finished:100% time:00:04:57
-
-> obj
-An object of class miRTalk 
-460 EV-derived miRNA-target interactions
 ```
+
