@@ -1,4 +1,4 @@
-Considering that limited number of miRNA-target interactions for mouse and especially rat, we add a parameter `EXOmotif` in the function `find_miRNA`, namely a sequence called EXOmotif to help miRNA secretion in EVs such as “CAUG”, “CGGGAG”. Step-by-step procedures are shown below:
+Considering that studies have demonstrated that sequence motifs within miRNAs can predict their secretion in EVs (https://doi.org/10.1038/s41586-021-04234-3), we add a parameter `EXOmotif` in the function `find_miRNA`, namely a sequence called EXOmotif to help miRNA secretion in EVs such as “CAUG”, “CGGGAG”. Step-by-step procedures are shown below:
 
 [1] load the example data
 ```
