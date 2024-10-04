@@ -1,5 +1,4 @@
-Considering that studies have demonstrated that sequence motifs within miRNAs can predict their secretion in EVs (see 10.1038/s41586-021-04234-3)
-we add a parameter `if_use_human_data` in the function `find_miRNA`, namely whether to use homologous human data in mir_info and mir2tar for mouse or rat scRNA-seq data. For human scRNA-seq data, no need to do it. For mouse or rat data, you can set it TRUE. Step-by-step procedures are shown below:
+Considering that limited miRNA-target interactions for mouse and rat in relative to human, we add a parameter `if_use_human_data` in the function `find_miRNA`, namely whether to use homologous human data in mir_info and mir2tar for mouse or rat scRNA-seq data. For human scRNA-seq data, no need to do it. For mouse or rat data, you can set it TRUE. Step-by-step procedures are shown below:
   
   [1] load the example data
 ```
