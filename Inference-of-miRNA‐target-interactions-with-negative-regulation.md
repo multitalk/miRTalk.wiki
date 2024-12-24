@@ -28,7 +28,7 @@ Warning: The following features are not present in the object: AGO2, not searchi
 ```
 > obj <- find_hvtg(object = obj)
 ```
-[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`. __Set the parameter `regulation` as `negative` for the inference of negatively regulated miRNA-target interactions. We use `risc` for the negative regulation.__
+[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`. __Set the parameter `regulation` as `negative` for the inference of negatively regulated miRNA-target interactions. We use `risc` for negative regulation.__
 ```
 > obj <- find_miRNA(object = obj,
                     mir_info = mir_info,
