@@ -20,7 +20,8 @@ Bcell Myeloid Stromal   Tcell   Tumor
                         species = "Human",
                         condition = rep("condition",length(sc_celltype)),
                         evbiog = evbiog,
-                        risc = risc)
+                        risc = risc,
+                        ritac = ritac)
 Warning: The following features are not present in the object: AGO2, not searching for symbol synonyms
 ```
 [3] Find highly variable target genes with DEGs and HVGs with `find_hvtg`
