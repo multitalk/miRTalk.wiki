@@ -22,6 +22,8 @@ __`evbiog`__ A data.frame of the system data containing extracellular vesicle bi
 
 __`risc`__ A data.frame of the system data containing RNA-induced silencing complex related genes of "Human", "Mouse", and "Rat"
 
+__`rtasc`__ A data.frame of the system data containing RNA-induced transcriptional activation complex related genes of "Human", "Mouse", and "Rat".
+
 __`score_scale_method`__ Methods for scale the Seurat scores of evbiog and risc signatures, "1" for min max scale used in scRNA-seq data by default, and "2" for rank scale. For small sample size, set it to "2" to reduce the zero scores
 
 __`target_scale_method`__ Methods for scale the target gene expression, "1" for rank scale used in scRNA-seq data by default, "2" for the scale with values divided by the max value for each sample, "3" for min max scale. For bulk RNA-seq, consider set it to "2" (all values >= 0) or "3" to reduce the significant heterogeneity of samples, especially human samples
@@ -46,6 +48,7 @@ __`gene2gene`__ A data.frame of the system data containing the gene orthologs am
                            if_use_evbiog_risc = TRUE,
                            evbiog = NULL,
                            risc = NULL,
+                           ritac = NULL,
                            score_scale_method = "1",
                            target_scale_method = "1",
                            database = "miRTarBase",
