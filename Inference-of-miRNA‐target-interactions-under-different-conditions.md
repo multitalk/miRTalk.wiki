@@ -20,7 +20,8 @@ sc_celltype
                         species = "Human",
                         condition = c(rep("Control", 250), rep("Disease", 265)),
                         evbiog = evbiog,
-                        risc = risc)
+                        risc = risc,
+                        ritac = ritac)
 Warning: The following features are not present in the object: AGO2, not searching for symbol synonyms
 ```
 [3] Find highly variable target genes with DEGs and HVGs with `find_hvtg`
