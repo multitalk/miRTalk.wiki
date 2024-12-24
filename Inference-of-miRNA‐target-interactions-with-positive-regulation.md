@@ -20,14 +20,15 @@ sc_celltype
                         species = "Human",
                         condition = rep("condition",length(sc_celltype)),
                         evbiog = evbiog,
-                        risc = risc)
+                        risc = risc,
+                        ritac = ritac)
 Warning: The following features are not present in the object: AGO2, not searching for symbol synonyms
 ```
 [3] Find highly variable target genes with DEGs and HVGs with `find_hvtg`
 ```
 > obj <- find_hvtg(object = obj)
 ```
-[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`. __Set the parameter `database` as `TarBase` and `regulation` as `negative` for the inference of negatively regulated miRNA-target interactions__
+[4] Find expressed miRNAs among all cells and generate background distribution for permutation test with `find_miRNA`. __Set the parameters `database` as `TarBase` and `regulation` as `negative` for the inference of negatively regulated miRNA-target interactions. We use `ritac` for positive regulation__
 ```
 > obj <- find_miRNA(object = obj,
                     mir_info = mir_info,
