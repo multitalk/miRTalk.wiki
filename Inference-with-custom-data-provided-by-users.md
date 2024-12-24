@@ -13,19 +13,22 @@ sc_celltype
      83      38      23      54     317 
 ```
 
-[2] create miRTalk object using single-cell transcriptomics data. Users can use their own `evbiog` and `risc`. See [`/data`](https://github.com/multitalk/miRTalk/tree/main/data) page for detailed information. __Keep the data type and colnames consistent with the system data.frame when using your own `evbiog_custom` and `risc_custom`__
+[2] create miRTalk object using single-cell transcriptomics data. Users can use their own `evbiog`, `risc`, and `ritac`. See [`/data`](https://github.com/multitalk/miRTalk/tree/main/data) page for detailed information. __Keep the data type and colnames consistent with the system data.frame when using your own `evbiog_custom`, `risc_custom`, and `ritac_custom`__
 ```
 > colnames(evbiog)
 [1] "species" "gene"
 > colnames(risc)
 [1] "species" "gene"
+> colnames(ritac)
+[1] "species" "gene" 
 
 > obj <- create_miRTalk(sc_data = sc_data,
                         sc_celltype = sc_celltype,
                         species = "Human",
                         condition = rep("condition",length(sc_celltype)),
                         evbiog = evbiog_custom,
-                        risc = risc_custom)
+                        risc = risc_custom,
+                        ritac = ritac_custom)
 ```
 [3] Find highly variable target genes with DEGs and HVGs with `find_hvtg`. Users can replace these genes stored in `obj@data[["var_genes"]]` with other genes, for example, `var_genes_custom`, a character containing genes. __Please run `find_hvtg` before replacing__
 ```
